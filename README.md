@@ -47,18 +47,13 @@ Java-Programming-Practice/
 │   └── strings/         # 20 - String problems
 ├── .gitignore
 └── README.mdjavascript
-## 🚀 How to Run
-
-1. Clone: `git clone https://github.com/Aditi6789/Java-Programming-Practice.git`
-2. Open in IntelliJ IDEA 2026.1.4
-3. Run: `javac src/oops/AbstractionDemo.java && java -cp src oops.AbstractionDemo`
 
 ## 🛠 Tech Stack
 
 - **Language:** Java (JDK 26.0.1)
 - **IDE:** IntelliJ IDEA 2026.1.4
 - **Version Control:** Git & GitHub
-- **Style:** Pro comments - Author: Aditi, Time: O(n), Type: Logic
+
 
 ## 🗺️ Learning Roadmap
 
@@ -68,14 +63,8 @@ Java-Programming-Practice/
 - [x] Arrays & Strings - 38 Problems Done
 - [x] Collections Framework - Complete (13 Demos)
 - [x] Exception Handling - Complete
-- [x] File Handling - Complete
-- [x] Java 8 Features - Complete (Lambda, Stream API)
-- [x] Multithreading - Complete
-- [ ] JDBC & System Design - Next
 
-## 📈 Progress
 
-Started: September 2026 | Status: Active Learning | Current Streak: 12+ Days | Total Files: 110+
 
 ## 💛 Connect
 
